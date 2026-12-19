@@ -177,7 +177,7 @@ logo, wordmark, label or lettering; extra, missing, fused or malformed fingers; 
 two hands in the hero shot; eye contact with the lens before the hero shot; broad smiling,
 grinning, laughing, winking or any comedic gesture; stiff mannequin posing, symmetrical stock
 poses, arms hanging straight; a different face, body, product or location between shots;
-altered, misspelled, restyled or reinvented logos, labels or lettering; the product changing
+altered, misspelled, restyled or reinvented logos, labels or lettering; added buttons, snaps, tabs, straps or fasteners that are not in the reference; the product changing
 shape, size or design during a camera move; misspelled, duplicated, distorted or extra words
 on the end card; any text overlay, caption or watermark other than the end card's approved text
 and the product's own labels; camera flash, flash pops, exposure changes, brightness pulses,
@@ -274,7 +274,7 @@ the stop-words: photorealistic, flawless, perfect skin, 8K, ultra sharp, cinemat
 | `{ROOM_TONE}` | Interior: `Faint natural interior ambience`. Exterior: `Faint high-altitude wind and fine drizzle` (match the set). |
 | Shot slots `{S*}` | Fill per Category adaptations. Verbs change, timecodes never. `{S1_PRODUCT_NOTE}` = how the product catches the eye ("with the yellow shoe on the raised foot near camera, catching the light"). Every S-slot must keep the product visible or motivate its absence. Every pose is asymmetric and editorial. |
 | `{S5_POSE}` / `{S7_POSE}` | Seated poses that show the product: "one ankle resting on the opposite knee, the shoe toward camera", "forearm along the armrest, wrist forward". |
-| `{S6_ADJUST_ACTION}` | A standing adjust the product actually allows: "a heel lift and toe pivot", "the fingers straightening the cuff", "a fingertip adjusting the brim". |
+| `{S6_ADJUST_ACTION}` | A standing adjust that touches ONLY parts listed in the dossier: "a heel lift and toe pivot", "a palm smoothing the printed sleeve", "a fingertip adjusting the brim". Never a cuff, tab, button or strap that is not visible in the reference: the model will invent it. |
 | `{S11_D4_ACTION}` | The backlit profile action with D4: "the hood rises over the head, rim light tracing the fabric edge", "both hands hold the shoe up beside the face". |
 | `{S13_D3_ACTION}` | Operating D3 exactly as the product works: "the hands draw the main zip up to the collar", "the fingers tie the laces". |
 | `{S14_D4_REVEAL}` | A tactile D4 macro: "the shoe cradled in hand, tilted so the suede nap catches the light", "a palm gliding across the shell, drizzle beading on the membrane". |

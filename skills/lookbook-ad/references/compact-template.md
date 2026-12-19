@@ -36,7 +36,7 @@ SHOTS:
 6.00 macro, {S14_D4_REVEAL}, raking light; {M14}
 6.75-8.00 HERO 85mm face, background soft: eyes down, {GESTURE_SHORT}, at 7.70 eyes lock the lens, ghost of amusement, not a smile; {M15}
 8.00-10.00 END CARD, locked off: flat {CARD_BG}, centred {CARD_LOCKUP_SHORT}{CARD_LOGO_REF_NOTE}. ONLY text: {ONLY_TEXT_LIST}, exactly as written. Fade to black 9.60-10.00 with the sound.
-AVOID: changed product or lettering; extra words; different face between shots; hands behind body or on logos; malformed fingers; smiles; flash; zoom; whip pans; moving card; plastic skin; {COLOUR_NEGATIVES_SHORT}; {SEPARATION_NEGATIVE}; vocals; whooshes.
+AVOID: changed product or lettering; added fasteners or tabs; extra words; different face between shots; hands behind body or on logos; malformed fingers; smiles; flash; zoom; whip pans; moving card; plastic skin; {COLOUR_NEGATIVES_SHORT}; {SEPARATION_NEGATIVE}; vocals; whooshes.
 ```
 
 `{REFS}`: ` + brand logo` / ` + model` when attached. `{FORMAT_SHORT}`: `Vertical 9:16` or
