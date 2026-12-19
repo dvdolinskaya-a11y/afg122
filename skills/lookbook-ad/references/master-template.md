@@ -124,8 +124,7 @@ The frame holds only the material.
 0.50–1.00 — CLOSE-UP, 50mm, eye level. The model's face sits on the {S2_THIRD} third, eyes
 lowered {S2_LOOK_TARGET}, a distracted thoughtful look, a strand of hair moving. {M2}
 1.00–1.25 — MEDIUM-CLOSE, 35mm, slightly low angle, the first frame of the motor-drive burst. The model perches
-on the edge of {SEAT}, one foot planted, one knee raised with the forearm resting on it
-{S1_PRODUCT_NOTE}. {M3}
+on the edge of {SEAT}, one foot planted, one knee raised with the forearm resting on it{S1_PRODUCT_NOTE}. {M3}
 1.25–1.50 — WIDE, 50mm, chest-height camera: the full reveal and the middle frame of the burst. Full
 body head-to-toe on the {S4_THIRD} third, weight on one leg, body angled 30 degrees, {S4_HAND_ACTION}.
 The whole product is clearly visible for the first time. {M4}
@@ -228,7 +227,7 @@ The end card is always locked off, in every mode.
 Ask once (default **NEUTRAL REALISM**).
 
 - **NEUTRAL REALISM (default):** `True-to-life colour as if straight from the sensor: neutral white balance, cool natural daylight, accurate skin tones with real variation (slight redness on the knuckles, nose and cheeks), no colour styling or film emulation. The palette is carried by {GRADE_PALETTE}. Natural highlight rolloff on the window, shadows open and neutral grey, never crushed. The product stays cleanly separated from the background at all times.`
-  `{COLOUR_NEGATIVES}`: `yellow, amber, orange or sepia colour cast; warm golden tint on the skin or the walls; teal-and-orange grading; heavy contrast or crushed blacks; oversaturated colour`
+  `{COLOUR_NEGATIVES}`: `a yellow, amber or sepia cast over the scene (the product's own colours stay exact); warm golden tint on the skin or the walls; teal-and-orange grading; heavy contrast or crushed blacks; oversaturated colour`
 - **SOFT FILMIC:** `Muted filmic colour keyed to {GRADE_PALETTE}, neutral white balance. Gently lifted blacks reading as soft charcoal, never crushed. Desaturated outside skin tones{GRADE_PRODUCT_NOTE}. Soft highlight rolloff on the light source. The product stays cleanly separated from the background at all times.`
   `{COLOUR_NEGATIVES}`: `yellow, amber or sepia colour cast; warm golden tint on the skin; teal-and-orange grading; oversaturated colour`
 - **WARM (only as the user's deliberate concept):** `Warm late-afternoon daylight as a deliberate concept, keyed to {GRADE_PALETTE}, while shadows stay neutral and skin stays true, never orange. The product's real colour stays exact. The product stays cleanly separated from the background at all times.`
@@ -256,7 +255,7 @@ the stop-words: photorealistic, flawless, perfect skin, 8K, ultra sharp, cinemat
 | `{MODEL_SPEC}` | Person provided → "the exact person in the attached model reference: same face, same age, same hair, same build in every single shot; identity never drifts" + wardrobe. No person → cast in context: age, skin tone with natural texture (freckles, moles, fine lines as fits the age), hair, presence, and an outfit in the separation palette (the product is the only saturated colour or metal on the body). |
 | `{STATE_CONTINUITY_IF_ANY}` | Any operable state that changes (hood, zip, clasp) gets an explicit per-shot arc: "STATE CONTINUITY: the hood is down in shots 1–10; in shot 11 the hands raise it; from shot 11 to the end it stays up." Omit if nothing changes state. |
 | `{D1..D4_FULL}` | D1 = base/lowest element; D2 = the signature detail the product is sold on; D3 = closure/hardware operable by hand; D4 = texture/layering/material. Full concrete phrases with official names. |
-| `{D1}`, `{D2}`, `{D4}` (in shots) | A short 3–7 word noun phrase for the same detail. |
+| `{D1}`, `{D2}`, `{D4}` (in shots) | A short 3–7 word noun phrase for the same detail, starting with a capital letter where it opens a sentence. If the product has NO lettering, replace the label/logo clause of the 3.00 shot with "the crisp edges and texture, sharp and geometrically stable from first frame to last" so the model does not invent a label. |
 | `{S0_HOOK_ANGLE}` | The angle that makes the D4 fragment most abstract and tactile: `raking side light grazing the surface`, `low angle along the edge`, `straight down onto the weave`. |
 | `{S2_THIRD}` / `{S4_THIRD}` | `left` or `right`, with air in the direction of the gaze. Alternate them (e.g. S2 left, S4 right). |
 | `{S2_LOOK_TARGET}` | Where the lowered gaze lands: "toward the shoes", "toward the watch", "toward the cuff". |
